@@ -59,7 +59,7 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({
     >
       {cover && (
         <CardHeader className="p-0">
-          <div className="relative h-48 sm:h-52 w-full overflow-hidden rounded-2xl bg-black/40">
+          <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black/40">
             <img
               src={cover}
               alt={headline}

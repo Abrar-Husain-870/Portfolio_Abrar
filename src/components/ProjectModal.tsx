@@ -85,7 +85,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 {/* Left Column: Image Preview + Action Buttons + Specs */}
                 <div className="md:col-span-5 flex flex-col gap-3.5">
                   {/* Image Frame */}
-                  <div className="relative aspect-video sm:aspect-[16/10] md:aspect-[16/11] rounded-2xl overflow-hidden bg-black/40 border border-white/10 shadow-lg">
+                  <div className="relative aspect-video rounded-2xl overflow-hidden bg-black/40 border border-white/10 shadow-lg">
                     <img
                       src={project.image}
                       alt={project.title}

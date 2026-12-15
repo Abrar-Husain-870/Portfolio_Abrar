@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   description: string;
-  category: 'Next.js' | 'React' | 'HTML' | 'Fullstack';
+  category: 'Next.js' | 'React' | 'HTML' | 'Fullstack' | 'Media Processing';
   tags: string[];
   image: string;
   liveUrl?: string;

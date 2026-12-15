@@ -4,7 +4,7 @@ import { Project } from '../types/portfolio';
 import { ArticleCard } from './ui/blog-post-card';
 import { ProjectModal } from './ProjectModal';
 
-const CATEGORIES = ["All", "Next.js", "React"];
+const CATEGORIES = ["All", "Next.js", "React", "Media Processing"];
 
 export const ProjectsSection: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -33,7 +33,7 @@ export const ProjectsSection: React.FC = () => {
           </div>
 
           {/* Category Filter Tabs */}
-          <div className="flex items-center gap-2 bg-white/5 backdrop-blur-md p-1.5 rounded-full border border-white/10 self-start md:self-auto">
+          <div className="flex flex-wrap items-center gap-2 bg-white/5 backdrop-blur-md p-1.5 rounded-2xl sm:rounded-full border border-white/10 self-start md:self-auto">
             {CATEGORIES.map((cat) => (
               <button
                 key={cat}

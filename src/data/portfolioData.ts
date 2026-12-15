@@ -6,6 +6,7 @@ import writifyImg from '../projects/writify.png';
 import jamaahImg from '../projects/jamaah journal.png';
 import keeperImg from '../projects/keeper.png';
 import ecommerceImg from '../projects/e-commerce.png';
+import censorStudioImg from '../projects/censor studio.jpeg';
 
 export const PERSONAL_INFO = {
   name: "Syed Abrar Husain",
@@ -132,6 +133,26 @@ export const PROJECTS: Project[] = [
       "Instructor feedback and grading modules saving hours of administrative overhead",
       "System-aware dark mode responsive UI built with React and Tailwind CSS",
       "Comprehensive student dashboards and submission history tracking"
+    ]
+  },
+  {
+    id: "censor-studio",
+    title: "Censor Studio",
+    description: "A local-first desktop video profanity auditor and censor editor that scans local folders or YouTube URLs, previews censored playback in real time, and exports lossless cleaned media. Features hybrid AI word-level alignment, 25ms manual trimming, and project history with undo/redo.",
+    longDescription: "Censor Studio is a free, local-first desktop application that lets you remove profanity from movies, TV shows, and YouTube videos right on your own computer. It scans local media folders or YouTube URLs with subtitle-first detection and hybrid AI word-level alignment, lets you preview every flagged word with 25ms trimmers and Mute, Bleep, Cut, or Ambient modes, and exports lossless cleaned media via FFmpeg (-c:v copy) without mandatory cloud uploads.",
+    category: "Media Processing",
+    tags: ["Python", "FastAPI", "FFmpeg", "Whisper AI"],
+    image: censorStudioImg,
+    liveUrl: "https://censor-studio.netlify.app/",
+    githubUrl: "https://github.com/Abrar-Husain-870/Censor-Studio",
+    spotlight: true,
+    role: "Media & AI Desktop App",
+    impact: "Python, FastAPI & FFmpeg",
+    features: [
+      "Real-time browser censor auditioning with Mute, 1 kHz Bleep, Ambient sounds, and Cut modes",
+      "Hybrid AI word-level precision (Offline faster-whisper CPU + Groq BYOK) with S −/+ & E −/+ trimmers",
+      "Smart 3-tier YouTube URL import with pre-download quality selection & rolling-caption cleanup",
+      "Lossless FFmpeg export (-c:v copy) for Video + Audio, Audio-only (.m4a), or Clean .srt subtitles"
     ]
   },
   {
@@ -287,6 +308,10 @@ export function generateBotResponse(userMessage: string): string {
     return "Jamā’ah Journal is a multi-faith prayer & reflection tracker app built with React 18, Firebase, and TailwindCSS. Live demo: https://jamaah-journal-2-0.vercel.app/ | GitHub: https://github.com/Abrar-Husain-870/PrayerTracker";
   }
 
+  if (msg.includes("censor")) {
+    return "Censor Studio is a free, local-first desktop video profanity auditor and censor editor built with Python, FastAPI, FFmpeg, and faster-whisper (with optional Groq BYOK). It supports real-time previewing with Mute, Bleep, Cut, and Ambient modes plus lossless FFmpeg export. Live site: https://censor-studio.netlify.app/ | GitHub: https://github.com/Abrar-Husain-870/Censor-Studio";
+  }
+
   if (msg.includes("experience") || msg.includes("intern") || msg.includes("work") || msg.includes("excelr") || msg.includes("etrain")) {
     return "Syed worked as a Full Stack Java Development Intern at ExcelR (July–Dec 2026) building Java + React web apps, and as a Python Data Science Intern at ETrain (Jun–Jul 2026) performing data analysis with NumPy and Pandas. He is currently in his final (4th) year of B.Tech CSE at Integral University!";
   }
@@ -300,7 +325,7 @@ export function generateBotResponse(userMessage: string): string {
   }
 
   if (msg.includes("project") || msg.includes("portfolio")) {
-    return "Syed has built projects including AppFlix, FinSight, Writify, Jamā’ah Journal, Keeper, and E-Commerce Store. Check out the Featured Work section above!";
+    return "Syed has built projects including AppFlix, FinSight, Writify, Censor Studio, Jamā’ah Journal, Keeper, and E-Commerce Store. Check out the Featured Work section above!";
   }
 
   if (msg.includes("hello") || msg.includes("hi") || msg.includes("hey")) {
